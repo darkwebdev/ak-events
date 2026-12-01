@@ -16769,6 +16769,257 @@
       }
     },
     {
+      "id": "act24sre",
+      "kind": "event",
+      "name": "A Flurry to the Flame",
+      "startTime": 1796050800,
+      "endTime": 1796900399,
+      "story": true,
+      "rerun": true,
+      "stages": [
+        {
+          "id": "act24side_st01",
+          "code": "CF-ST-1",
+          "name": "Nightmare",
+          "ap": 0,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_01",
+          "code": "CF-1",
+          "name": "Forest Menaces",
+          "ap": 9,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_tr01",
+          "code": "CF-TR-1",
+          "name": "Attack! King of the Skies!",
+          "ap": 0,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_02",
+          "code": "CF-2",
+          "name": "Hard As A Rock",
+          "ap": 9,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_03",
+          "code": "CF-3",
+          "name": "Head-on Assault",
+          "ap": 9,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_04",
+          "code": "CF-4",
+          "name": "Broken Wings",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_st02",
+          "code": "CF-ST-2",
+          "name": "A Bright Flame in the Dark Forest",
+          "ap": 0,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_05",
+          "code": "CF-5",
+          "name": "Brutal Perpetrator",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_06",
+          "code": "CF-6",
+          "name": "No-Fly Zone",
+          "ap": 21,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_07",
+          "code": "CF-7",
+          "name": "Heart-Piercing Strike",
+          "ap": 21,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_08",
+          "code": "CF-8",
+          "name": "Treachery begets Consequences",
+          "ap": 21,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_09",
+          "code": "CF-9",
+          "name": "Battle! Blazin' Soul of a Warrior!",
+          "ap": 10,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_st03",
+          "code": "CF-ST-3",
+          "name": "Dawn",
+          "ap": 0,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_ex01",
+          "code": "CF-EX-1",
+          "name": "Mountain Tremors",
+          "ap": 10,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_ex02",
+          "code": "CF-EX-2",
+          "name": "Big Brawl In The Forest",
+          "ap": 10,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_ex03",
+          "code": "CF-EX-3",
+          "name": "A Tough Match-up",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_ex04",
+          "code": "CF-EX-4",
+          "name": "Fall Hazard",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_ex05",
+          "code": "CF-EX-5",
+          "name": "You Shall Not Pass",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_ex06",
+          "code": "CF-EX-6",
+          "name": "Dangerous Climb",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_ex07",
+          "code": "CF-EX-7",
+          "name": "Birth of a Hero",
+          "ap": 20,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_ex08",
+          "code": "CF-EX-8",
+          "name": "Torched Alight",
+          "ap": 20,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_s01",
+          "code": "CF-S-1",
+          "name": "Ultimate Skills Showdown",
+          "ap": 10,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act24side_ex01#f#",
+          "code": "CF-EX-1",
+          "name": "Mountain Tremors",
+          "ap": 10,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act24side_ex02#f#",
+          "code": "CF-EX-2",
+          "name": "Big Brawl In The Forest",
+          "ap": 10,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act24side_ex03#f#",
+          "code": "CF-EX-3",
+          "name": "A Tough Match-up",
+          "ap": 15,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act24side_ex04#f#",
+          "code": "CF-EX-4",
+          "name": "Fall Hazard",
+          "ap": 15,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act24side_ex05#f#",
+          "code": "CF-EX-5",
+          "name": "You Shall Not Pass",
+          "ap": 15,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act24side_ex06#f#",
+          "code": "CF-EX-6",
+          "name": "Dangerous Climb",
+          "ap": 15,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act24side_ex07#f#",
+          "code": "CF-EX-7",
+          "name": "Birth of a Hero",
+          "ap": 20,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act24side_ex08#f#",
+          "code": "CF-EX-8",
+          "name": "Torched Alight",
+          "ap": 20,
+          "op": 1,
+          "mode": "challenge"
+        }
+      ]
+    },
+    {
       "id": "act50side",
       "kind": "event",
       "name": "Thunder in the Azure Dream",
@@ -21918,256 +22169,6 @@
         "enStart": 1709035200,
         "cnStart": 1688616000
       }
-    },
-    {
-      "id": "act24side",
-      "kind": "event",
-      "name": "A Flurry to the Flame",
-      "startTime": 1694088000,
-      "endTime": 1695293999,
-      "story": true,
-      "stages": [
-        {
-          "id": "act24side_st01",
-          "code": "CF-ST-1",
-          "name": "Nightmare",
-          "ap": 0,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_01",
-          "code": "CF-1",
-          "name": "Forest Menaces",
-          "ap": 9,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_tr01",
-          "code": "CF-TR-1",
-          "name": "Attack! King of the Skies!",
-          "ap": 0,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_02",
-          "code": "CF-2",
-          "name": "Hard As A Rock",
-          "ap": 9,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_03",
-          "code": "CF-3",
-          "name": "Head-on Assault",
-          "ap": 9,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_04",
-          "code": "CF-4",
-          "name": "Broken Wings",
-          "ap": 15,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_st02",
-          "code": "CF-ST-2",
-          "name": "A Bright Flame in the Dark Forest",
-          "ap": 0,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_05",
-          "code": "CF-5",
-          "name": "Brutal Perpetrator",
-          "ap": 15,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_06",
-          "code": "CF-6",
-          "name": "No-Fly Zone",
-          "ap": 21,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_07",
-          "code": "CF-7",
-          "name": "Heart-Piercing Strike",
-          "ap": 21,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_08",
-          "code": "CF-8",
-          "name": "Treachery begets Consequences",
-          "ap": 21,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_09",
-          "code": "CF-9",
-          "name": "Battle! Blazin' Soul of a Warrior!",
-          "ap": 10,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_st03",
-          "code": "CF-ST-3",
-          "name": "Daybreak",
-          "ap": 0,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_ex01",
-          "code": "CF-EX-1",
-          "name": "Mountain Tremors",
-          "ap": 10,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_ex02",
-          "code": "CF-EX-2",
-          "name": "Big Brawl In The Forest",
-          "ap": 10,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_ex03",
-          "code": "CF-EX-3",
-          "name": "A Tough Match-up",
-          "ap": 15,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_ex04",
-          "code": "CF-EX-4",
-          "name": "Fall Hazard",
-          "ap": 15,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_ex05",
-          "code": "CF-EX-5",
-          "name": "You Shall Not Pass",
-          "ap": 15,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_ex06",
-          "code": "CF-EX-6",
-          "name": "Dangerous Climb",
-          "ap": 15,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_ex07",
-          "code": "CF-EX-7",
-          "name": "Birth of a Hero",
-          "ap": 20,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_ex08",
-          "code": "CF-EX-8",
-          "name": "Torched Alight",
-          "ap": 20,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_s01",
-          "code": "CF-S-1",
-          "name": "Ultimate Skills Showdown",
-          "ap": 10,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act24side_ex01#f#",
-          "code": "CF-EX-1",
-          "name": "Mountain Tremors",
-          "ap": 10,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act24side_ex02#f#",
-          "code": "CF-EX-2",
-          "name": "Big Brawl In The Forest",
-          "ap": 10,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act24side_ex03#f#",
-          "code": "CF-EX-3",
-          "name": "A Tough Match-up",
-          "ap": 15,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act24side_ex04#f#",
-          "code": "CF-EX-4",
-          "name": "Fall Hazard",
-          "ap": 15,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act24side_ex05#f#",
-          "code": "CF-EX-5",
-          "name": "You Shall Not Pass",
-          "ap": 15,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act24side_ex06#f#",
-          "code": "CF-EX-6",
-          "name": "Dangerous Climb",
-          "ap": 15,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act24side_ex07#f#",
-          "code": "CF-EX-7",
-          "name": "Birth of a Hero",
-          "ap": 20,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act24side_ex08#f#",
-          "code": "CF-EX-8",
-          "name": "Torched Alight",
-          "ap": 20,
-          "op": 1,
-          "mode": "challenge"
-        }
-      ]
     },
     {
       "id": "act14mini",

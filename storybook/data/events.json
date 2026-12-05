@@ -1072,6 +1072,62 @@
     }
   },
   {
+    "name": "Stars Don't Sleep",
+    "start": "2027-05-26",
+    "end": "2027-06-09",
+    "globalStart": "2027-05-26",
+    "globalEnd": "2027-06-09",
+    "cnStart": "2026-12-02",
+    "cnEnd": "2026-12-16",
+    "datesPredicted": true,
+    "type": "Side Story",
+    "image": "data/images/CN_Stars_Don%27t_Sleep_banner.png",
+    "link": "https://arknights.wiki.gg/wiki/Stars_Don%27t_Sleep",
+    "origPrime": null,
+    "hhPermits": 3,
+    "dailyFreePulls": null,
+    "bannerPermits": null,
+    "intCerts": null,
+    "banner": {
+      "name": "Once Upon A Night",
+      "type": "Standard",
+      "sparkEligible": false,
+      "operators": [
+        {
+          "name": "Morpheus",
+          "charId": null,
+          "star": 6,
+          "class": "Caster",
+          "limited": false,
+          "icon": "data/images/operators/60px-Morpheus_icon.png",
+          "sparkCost": null
+        },
+        {
+          "name": "Roland",
+          "charId": null,
+          "star": 5,
+          "class": "Sniper",
+          "limited": false,
+          "icon": "data/images/operators/60px-Roland_icon.png",
+          "sparkCost": null
+        },
+        {
+          "name": "Almond",
+          "charId": "char_4105_almond",
+          "star": 5,
+          "class": "Specialist",
+          "limited": false,
+          "icon": "data/images/operators/60px-Almond_icon.png",
+          "sparkCost": null
+        }
+      ],
+      "globalStart": null,
+      "globalEnd": null,
+      "cnStart": "2026-12-02",
+      "cnEnd": "2026-12-16"
+    }
+  },
+  {
     "name": "Unrealized Realities",
     "start": "2026-05-21",
     "end": "2026-06-04",

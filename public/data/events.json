@@ -1,56 +1,5 @@
 [
   {
-    "name": "A Flurry to the Flame",
-    "start": "2026-11-30",
-    "end": "2026-12-10",
-    "globalStart": "2026-11-30",
-    "globalEnd": "2026-12-10",
-    "cnStart": "2026-06-15",
-    "cnEnd": "2026-06-25",
-    "datesPredicted": false,
-    "globalStartAt": "2026-11-30T15:00:00.000Z",
-    "globalEndAt": "2026-12-10T10:59:59.000Z",
-    "type": "Crossover (Side Story Rerun) (Rerun)",
-    "image": "data/images/EN_A_Flurry_to_the_Flame_Rerun_banner.png",
-    "link": "https://arknights.wiki.gg/wiki/A_Flurry_to_the_Flame_Rerun",
-    "origPrime": 31,
-    "hhPermits": 3,
-    "dailyFreePulls": null,
-    "bannerPermits": null,
-    "intCerts": null,
-    "banner": {
-      "name": "Sharpened by Flame Rerun",
-      "type": "Limited",
-      "sparkEligible": true,
-      "operators": [
-        {
-          "name": "Kirin R Yato",
-          "charId": "char_1029_yato2",
-          "star": 6,
-          "class": "Specialist",
-          "limited": true,
-          "icon": "data/images/operators/60px-Kirin_R_Yato_icon.png",
-          "sparkCost": 300
-        },
-        {
-          "name": "Rathalos S Noir Corne",
-          "charId": "char_1030_noirc2",
-          "star": 5,
-          "class": "Guard",
-          "limited": true,
-          "icon": "data/images/operators/60px-Rathalos_S_Noir_Corne_icon.png",
-          "sparkCost": 75
-        }
-      ],
-      "globalStart": "2026-11-30",
-      "globalEnd": "2026-12-14",
-      "cnStart": "2026-06-15",
-      "cnEnd": "2026-06-29",
-      "globalStartAt": "2026-11-30T15:00:00.000Z",
-      "globalEndAt": "2026-12-14T10:59:59.000Z"
-    }
-  },
-  {
     "name": "Contingency Contract Obliteration",
     "start": "2026-12-10",
     "end": "2026-12-24",

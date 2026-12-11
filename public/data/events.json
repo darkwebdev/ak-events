@@ -121,25 +121,6 @@
     }
   },
   {
-    "name": "Magic and Friendship",
-    "start": "2026-12-17",
-    "end": "2027-01-07",
-    "globalStart": "2026-12-17",
-    "globalEnd": "2027-01-07",
-    "cnStart": "2026-07-03",
-    "cnEnd": "2026-07-24",
-    "datesPredicted": true,
-    "type": "Crossover event",
-    "image": "data/images/CN_Magic_and_Friendship_banner.png",
-    "link": "https://arknights.wiki.gg/wiki/Magic_and_Friendship",
-    "origPrime": null,
-    "hhPermits": null,
-    "dailyFreePulls": null,
-    "bannerPermits": null,
-    "intCerts": null,
-    "banner": null
-  },
-  {
     "name": "Bolívar Diagnosed",
     "start": "2026-12-24",
     "end": "2026-12-31",

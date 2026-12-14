@@ -130,8 +130,66 @@
     "cnEnd": "2026-07-17",
     "datesPredicted": false,
     "type": "Story Collection",
-    "image": "data/images/CN_Bol%C3%ADvar_Diagnosed_banner.png",
+    "image": "data/images/EN_Bol%C3%ADvar_Diagnosed_banner.png",
     "link": "https://arknights.wiki.gg/wiki/Bol%C3%ADvar_Diagnosed",
+    "origPrime": 18,
+    "hhPermits": null,
+    "dailyFreePulls": null,
+    "bannerPermits": null,
+    "intCerts": null,
+    "banner": {
+      "name": "Deterministic Chaos",
+      "type": "Standard",
+      "sparkEligible": false,
+      "operators": [
+        {
+          "name": "Aphrissa",
+          "charId": null,
+          "star": 6,
+          "class": "Caster",
+          "limited": false,
+          "icon": "data/images/operators/60px-Aphrissa_icon.png",
+          "sparkCost": null
+        },
+        {
+          "name": "Pedro",
+          "charId": null,
+          "star": 5,
+          "class": "Supporter",
+          "limited": false,
+          "icon": "data/images/operators/60px-Pedro_icon.png",
+          "sparkCost": null
+        },
+        {
+          "name": "Cairn",
+          "charId": "char_4214_cairn",
+          "star": 5,
+          "class": "Defender",
+          "limited": false,
+          "icon": "data/images/operators/60px-Cairn_icon.png",
+          "sparkCost": null
+        }
+      ],
+      "globalStart": "2026-12-17",
+      "globalEnd": "2026-12-31",
+      "cnStart": "2026-07-10",
+      "cnEnd": "2026-07-24",
+      "globalStartAt": "2026-12-17T15:00:00.000Z",
+      "globalEndAt": "2026-12-31T10:59:59.000Z"
+    }
+  },
+  {
+    "name": "Friendship and Magic",
+    "start": "2026-12-17",
+    "end": "2027-12-27",
+    "globalStart": "2026-12-17",
+    "globalEnd": "2027-12-27",
+    "cnStart": "2026-07-03",
+    "cnEnd": "2026-07-24",
+    "datesPredicted": false,
+    "type": "Crossover event",
+    "image": "data/images/EN_Friendship_and_Magic_banner.png",
+    "link": "https://arknights.wiki.gg/wiki/Friendship_and_Magic",
     "origPrime": null,
     "hhPermits": null,
     "dailyFreePulls": null,
@@ -161,19 +219,21 @@
           "sparkCost": null
         },
         {
-          "name": "Wulfenite",
-          "charId": "char_4171_wulfen",
+          "name": "Cairn",
+          "charId": "char_4214_cairn",
           "star": 5,
-          "class": "Specialist",
+          "class": "Defender",
           "limited": false,
-          "icon": "data/images/operators/60px-Wulfenite_icon.png",
+          "icon": "data/images/operators/60px-Cairn_icon.png",
           "sparkCost": null
         }
       ],
-      "globalStart": null,
-      "globalEnd": null,
+      "globalStart": "2026-12-17",
+      "globalEnd": "2026-12-31",
       "cnStart": "2026-07-10",
-      "cnEnd": "2026-07-24"
+      "cnEnd": "2026-07-24",
+      "globalStartAt": "2026-12-17T15:00:00.000Z",
+      "globalEndAt": "2026-12-31T10:59:59.000Z"
     }
   },
   {

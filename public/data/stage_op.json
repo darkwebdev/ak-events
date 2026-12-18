@@ -6772,7 +6772,7 @@
       "info": {
         "type": "sideStory",
         "storyline": "ssLine_12",
-        "storylineOrder": 0,
+        "storylineOrder": 5,
         "movement": null,
         "year": 1,
         "yearOrder": 10,
@@ -11903,7 +11903,7 @@
       "info": {
         "type": "sideStory",
         "storyline": "ssLine_12",
-        "storylineOrder": 2,
+        "storylineOrder": 13,
         "movement": null,
         "year": 5,
         "yearOrder": 3,
@@ -16769,6 +16769,170 @@
       }
     },
     {
+      "id": "act21mini",
+      "kind": "event",
+      "name": "Bolívar Diagnosed",
+      "startTime": 1797508800,
+      "endTime": 1798109999,
+      "story": true,
+      "stages": [
+        {
+          "id": "act21mini_01",
+          "code": "BD-1",
+          "name": "Consumable",
+          "ap": 9,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act21mini_02",
+          "code": "BD-2",
+          "name": "World Behind the Door",
+          "ap": 9,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act21mini_03",
+          "code": "BD-3",
+          "name": "'Tick, Tock'",
+          "ap": 12,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act21mini_04",
+          "code": "BD-4",
+          "name": "Out-of-Control Sandbox",
+          "ap": 12,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act21mini_05",
+          "code": "BD-5",
+          "name": "Come And Join Us",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act21mini_06",
+          "code": "BD-6",
+          "name": "Experiment Protocol",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act21mini_07",
+          "code": "BD-7",
+          "name": "Uninterrupted Power",
+          "ap": 21,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act21mini_08",
+          "code": "BD-8",
+          "name": "Endpoint of Computation",
+          "ap": 21,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act21mini_s01",
+          "code": "BD-S-1",
+          "name": "'Never Back Down'",
+          "ap": 0,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act21mini_s02",
+          "code": "BD-S-2",
+          "name": "'Test Startup'",
+          "ap": 0,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act21mini_01#f#",
+          "code": "BD-1",
+          "name": "Consumable",
+          "ap": 9,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act21mini_02#f#",
+          "code": "BD-2",
+          "name": "World Behind the Door",
+          "ap": 9,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act21mini_03#f#",
+          "code": "BD-3",
+          "name": "'Tick, Tock'",
+          "ap": 12,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act21mini_04#f#",
+          "code": "BD-4",
+          "name": "Out-of-Control Sandbox",
+          "ap": 12,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act21mini_05#f#",
+          "code": "BD-5",
+          "name": "Come And Join Us",
+          "ap": 15,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act21mini_06#f#",
+          "code": "BD-6",
+          "name": "Experiment Protocol",
+          "ap": 15,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act21mini_07#f#",
+          "code": "BD-7",
+          "name": "Uninterrupted Power",
+          "ap": 21,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act21mini_08#f#",
+          "code": "BD-8",
+          "name": "Endpoint of Computation",
+          "ap": 21,
+          "op": 1,
+          "mode": "challenge"
+        }
+      ],
+      "info": {
+        "type": "vignette",
+        "storyline": "ssLine_12",
+        "storylineOrder": 18,
+        "movement": null,
+        "year": 7,
+        "yearOrder": 10,
+        "enStart": 1797508800,
+        "cnStart": 1783638000
+      }
+    },
+    {
       "id": "act24sre",
       "kind": "event",
       "name": "A Flurry to the Flame",
@@ -18255,7 +18419,7 @@
       "info": {
         "type": "sideStory",
         "storyline": "ssLine_12",
-        "storylineOrder": 5,
+        "storylineOrder": 17,
         "movement": null,
         "year": 7,
         "yearOrder": 5,
@@ -20238,7 +20402,7 @@
       "info": {
         "type": "sideStory",
         "storyline": "ssLine_12",
-        "storylineOrder": 3,
+        "storylineOrder": 14,
         "movement": null,
         "year": 6,
         "yearOrder": 11,
@@ -21180,7 +21344,7 @@
       "info": {
         "type": "vignette",
         "storyline": "ssLine_12",
-        "storylineOrder": 17,
+        "storylineOrder": 11,
         "movement": null,
         "year": 6,
         "yearOrder": 2,
@@ -21998,7 +22162,7 @@
       "info": {
         "type": "vignette",
         "storyline": "ssLine_12",
-        "storylineOrder": 15,
+        "storylineOrder": 9,
         "movement": null,
         "year": 5,
         "yearOrder": 7,
@@ -22162,7 +22326,7 @@
       "info": {
         "type": "vignette",
         "storyline": "ssLine_12",
-        "storylineOrder": 14,
+        "storylineOrder": 15,
         "movement": null,
         "year": 5,
         "yearOrder": 2,
@@ -22784,7 +22948,7 @@
       "info": {
         "type": "vignette",
         "storyline": "ssLine_12",
-        "storylineOrder": 13,
+        "storylineOrder": 8,
         "movement": null,
         "year": 4,
         "yearOrder": 2,
@@ -22948,7 +23112,7 @@
       "info": {
         "type": "vignette",
         "storyline": "ssLine_12",
-        "storylineOrder": 12,
+        "storylineOrder": 7,
         "movement": null,
         "year": 3,
         "yearOrder": 8,
@@ -23378,7 +23542,7 @@
       "info": {
         "type": "vignette",
         "storyline": "ssLine_12",
-        "storylineOrder": 11,
+        "storylineOrder": 6,
         "movement": null,
         "year": 2,
         "yearOrder": 11,
@@ -23526,7 +23690,7 @@
       "info": {
         "type": "vignette",
         "storyline": "ssLine_12",
-        "storylineOrder": 10,
+        "storylineOrder": 4,
         "movement": null,
         "year": 2,
         "yearOrder": 7,
@@ -23674,7 +23838,7 @@
       "info": {
         "type": "vignette",
         "storyline": "ssLine_12",
-        "storylineOrder": 9,
+        "storylineOrder": 3,
         "movement": null,
         "year": 2,
         "yearOrder": 3,
@@ -24103,6 +24267,10 @@
     "ap_supply_lt_100_2026_5": {
       "name": "Handmade Tea Bags",
       "sanity": 100
+    },
+    "ap_supply_lt_120_2026_2": {
+      "name": "Oven-fresh Banolim Sweet Potato Pizza",
+      "sanity": 120
     }
   }
 }

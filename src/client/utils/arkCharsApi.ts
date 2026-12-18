@@ -1,6 +1,7 @@
 // Thin GraphQL client for ak-account-api — see config.js for the endpoint itself.
 import { arkAccountApiUrl } from '../config.js';
 import type { ArkAuth } from '../types.js';
+import { AccountApiError } from './accountErrors.js';
 
 const API_URL = arkAccountApiUrl;
 
@@ -10,14 +11,34 @@ interface GraphqlResponse<T> {
 }
 
 async function graphqlRequest<T>(query: string, variables: Record<string, unknown>): Promise<T> {
-  const res = await fetch(API_URL, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ query, variables }),
-  });
-  const json = (await res.json()) as GraphqlResponse<T>;
+  let res: Response;
+  try {
+    res = await fetch(API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ query, variables }),
+    });
+  } catch (err) {
+    // No answer at all: offline, DNS, CORS, connection reset.
+    throw new AccountApiError('network', (err as Error)?.message || String(err));
+  }
+  // The server answered, but not with GraphQL: Cloud Run's own 503 page while the
+  // service is down, a 429 from the rate limiter, a 500 from a crash.
+  let json: GraphqlResponse<T>;
+  try {
+    json = (await res.json()) as GraphqlResponse<T>;
+  } catch {
+    throw new AccountApiError(
+      'http',
+      `HTTP ${res.status ?? '?'}: not a GraphQL response`,
+      res.status
+    );
+  }
   if (json.errors?.length) {
     throw new Error(json.errors[0]?.message || 'GraphQL request failed');
+  }
+  if (res.ok === false || !json.data) {
+    throw new AccountApiError('http', `HTTP ${res.status ?? '?'}`, res.status);
   }
   return json.data;
 }

@@ -8,6 +8,12 @@ import {
   fetchAccountData,
   type FetchAccountDataResult,
 } from '../../utils/arkCharsApi.js';
+import {
+  describeAccountError,
+  describeAccountFailure,
+  type AccountErrorInfo,
+  type AccountStep,
+} from '../../utils/accountErrors.js';
 import type { ArkAuth, LinkedAccount } from '../../types.js';
 import './index.css';
 
@@ -33,6 +39,47 @@ function LastUpdated({ date }: { date: Date }) {
     >
       Updated {formatTimeAgo(date, now)}
     </time>
+  );
+}
+
+const ACTION_LABELS = {
+  retry: 'Try again',
+  reconnect: 'Log in again',
+  resend: 'Send a new code',
+  reload: 'Reload page',
+} as const;
+
+// What went wrong, what to do about it, a button that does it, and the raw error
+// tucked under "Details" for bug reports.
+function AccountError({
+  error,
+  busy,
+  onAction,
+}: {
+  error: AccountErrorInfo;
+  busy: boolean;
+  onAction: (action: NonNullable<AccountErrorInfo['action']>) => void;
+}) {
+  const { action } = error;
+  return (
+    <div className="ak-ark-account-error" role="alert">
+      <p className="ak-ark-account-error-title">{error.title}</p>
+      <p className="ak-ark-account-error-hint">{error.hint}</p>
+      {action && (
+        <button
+          type="button"
+          className="ak-button-secondary ak-ark-account-error-action"
+          onClick={() => onAction(action)}
+          disabled={busy}
+        >
+          {ACTION_LABELS[action]}
+        </button>
+      )}
+      <details className="ak-ark-account-error-details">
+        <summary>Details</summary>
+        <code>{error.detail}</code>
+      </details>
+    </div>
   );
 }
 
@@ -63,28 +110,37 @@ export function ArknightsAccount({
   // closed on later visits.
   const [warningHidden, setWarningHidden] = useStorage('ak-events-arknights-warning-hidden', false);
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<AccountErrorInfo | null>(null);
 
-  async function handleSendCode(e: React.FormEvent) {
-    e.preventDefault();
+  function fail(info: AccountErrorInfo, step: AccountStep) {
+    console.error(`[ArknightsAccount] ${step} failed:`, info.detail);
+    setError(info);
+  }
+
+  async function sendCode() {
     setError(null);
     setBusy(true);
     try {
       const result = await sendAuthCode(email);
       if (result.success) {
+        setCode('');
         setPendingStep('code');
       } else {
-        setError(result.message || 'Failed to send code.');
+        fail(describeAccountFailure(result.message, 'sendCode'), 'sendCode');
       }
     } catch (err) {
-      setError((err as Error).message);
+      fail(describeAccountError(err, 'sendCode'), 'sendCode');
     } finally {
       setBusy(false);
     }
   }
 
-  async function handleVerifyCode(e: React.FormEvent) {
+  function handleSendCode(e: React.FormEvent) {
     e.preventDefault();
+    sendCode();
+  }
+
+  async function verifyCode() {
     setError(null);
     setBusy(true);
     try {
@@ -104,13 +160,18 @@ export function ArknightsAccount({
         // game-logout side effect up front, on the email form.
         await fetchAndApply(auth);
       } else {
-        setError(result.error || 'Invalid or expired code.');
+        fail(describeAccountFailure(result.error, 'verifyCode'), 'verifyCode');
       }
     } catch (err) {
-      setError((err as Error).message);
+      fail(describeAccountError(err, 'verifyCode'), 'verifyCode');
     } finally {
       setBusy(false);
     }
+  }
+
+  function handleVerifyCode(e: React.FormEvent) {
+    e.preventDefault();
+    verifyCode();
   }
 
   function handleCancelCode() {
@@ -147,12 +208,8 @@ export function ArknightsAccount({
       // Show the real error and keep the session: a failure isn't always an
       // expired token (a backend error, a schema mismatch), and dropping the
       // session here used to send the user back to the email code for those too.
-      // Refresh retries; the log-out button starts over with a new code.
-      console.error('[ArknightsAccount] fetchAccountData failed:', err);
-      const message = (err as Error)?.message || String(err);
-      setError(
-        `Could not fetch account data: ${message}. Try Refresh, or log out and reconnect if your session expired.`
-      );
+      // The error box offers the fix: try again, or log in again with a new code.
+      fail(describeAccountError(err, 'fetch'), 'fetch');
     } finally {
       setBusy(false);
     }
@@ -281,7 +338,20 @@ export function ArknightsAccount({
         </div>
       )}
 
-      {error && <p className="ak-ark-account-error">{error}</p>}
+      {error && (
+        <AccountError
+          error={error}
+          busy={busy}
+          onAction={(action) => {
+            if (action === 'reload') window.location.reload();
+            else if (action === 'reconnect') handleLogout();
+            else if (action === 'resend') sendCode();
+            else if (connected) fetchAndApply(authState);
+            else if (pendingStep === 'email') sendCode();
+            else verifyCode();
+          }}
+        />
+      )}
     </div>
   );
 }

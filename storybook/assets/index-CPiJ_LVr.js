@@ -1,0 +1,1 @@
+import{j as r}from"./jsx-runtime-B_Tt8sKH.js";import{P as o}from"./PullIcon-C3GMHfEN.js";function a({children:s}){const t=parseFloat(String(s));return r.jsxs(r.Fragment,{children:[r.jsx(o,{}),"×",t]})}export{a as P};

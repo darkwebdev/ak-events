@@ -148,7 +148,9 @@ function stepError(step: AccountStep, detail: string): AccountErrorInfo {
   // reports every such rejection as a bare "Arkprts error." (the base message of the
   // library it uses, without the game's own reason), so the cause can't be told from
   // here. Logging in again with a new code is the one step that fixes it on our side.
-  if (/arkprts|token|auth|login|session|expired|unauthori[sz]ed|forbidden/i.test(detail)) {
+  if (
+    /arkprts|verify fail|token|auth|login|session|expired|unauthori[sz]ed|forbidden/i.test(detail)
+  ) {
     return {
       title: "The game didn't accept your saved login.",
       hint: 'Log in again with a new email code. If that fails too, the game servers may be having trouble: try again later.',

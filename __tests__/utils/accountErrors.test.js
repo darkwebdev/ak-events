@@ -18,6 +18,11 @@ describe('describeAccountError', () => {
     expect(info.detail).toBe('Arkprts error.');
   });
 
+  test("the game's real rejection (once ak-account passes it through) offers to log in again", () => {
+    const info = describeAccountError(new Error('[400] {"message": "verify fail"}'), 'fetch');
+    expect(info.action).toBe('reconnect');
+  });
+
   test('no answer from the server says so and offers a retry', () => {
     const info = describeAccountError(new TypeError('Failed to fetch'), 'fetch');
     expect(info.title).toBe("Can't reach the account server.");

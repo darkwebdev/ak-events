@@ -182,6 +182,44 @@
 
 .ak-ark-account-error {
   margin: 10px 0 0;
+  padding: 8px 10px;
+  border-left: 3px solid var(--ak-orundum-color);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--ak-orundum-color) 10%, transparent);
   font-size: 13px;
+}
+
+.ak-ark-account-error p {
+  margin: 0;
+}
+
+.ak-ark-account-error-title {
+  font-weight: 600;
   color: var(--ak-orundum-color);
+}
+
+.ak-ark-account-error .ak-ark-account-error-hint {
+  margin-top: 4px;
+  color: var(--ak-text);
+}
+
+.ak-ark-account-error-action {
+  margin-top: 8px;
+}
+
+.ak-ark-account-error-details {
+  margin-top: 6px;
+  color: var(--ak-text-muted);
+  font-size: 12px;
+}
+
+.ak-ark-account-error-details summary {
+  cursor: pointer;
+}
+
+.ak-ark-account-error-details code {
+  display: block;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
 }

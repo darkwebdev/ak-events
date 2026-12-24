@@ -14890,6 +14890,247 @@
       }
     },
     {
+      "id": "permanent_sidestory_33_Act_or_Die",
+      "kind": "sideStory",
+      "name": "Act or Die",
+      "stages": [
+        {
+          "id": "act43side_st01",
+          "code": "AD-ST-1",
+          "name": "To Incite a Death",
+          "ap": 0,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_tr01",
+          "code": "AD-TR-1",
+          "name": "Entr'acte",
+          "ap": 0,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_01",
+          "code": "AD-1",
+          "name": "Rehearsal Day",
+          "ap": 9,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_02",
+          "code": "AD-2",
+          "name": "Rehearsing a Tragedy",
+          "ap": 9,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_03",
+          "code": "AD-3",
+          "name": "Dramatique",
+          "ap": 12,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_04",
+          "code": "AD-4",
+          "name": "An Absurd Morning",
+          "ap": 12,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_st02",
+          "code": "AD-ST-2",
+          "name": "Focus",
+          "ap": 0,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_05",
+          "code": "AD-5",
+          "name": "Promises of Reunion",
+          "ap": 12,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_06",
+          "code": "AD-6",
+          "name": "Rewind the Monologue",
+          "ap": 21,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_07",
+          "code": "AD-7",
+          "name": "Blood Diamond's Song",
+          "ap": 21,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_08",
+          "code": "AD-8",
+          "name": "Take a Bow",
+          "ap": 21,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_st03",
+          "code": "AD-ST-3",
+          "name": "A Word to the Audience",
+          "ap": 0,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_ex01",
+          "code": "AD-EX-1",
+          "name": "Dusty Prop Room",
+          "ap": 10,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_ex02",
+          "code": "AD-EX-2",
+          "name": "Actors' Makeup Room",
+          "ap": 10,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_ex03",
+          "code": "AD-EX-3",
+          "name": "Studio Area",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_ex04",
+          "code": "AD-EX-4",
+          "name": "Outdoor Shooting Area",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_ex05",
+          "code": "AD-EX-5",
+          "name": "Film Screening Room",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_ex06",
+          "code": "AD-EX-6",
+          "name": "Mobile Self-Service Bar",
+          "ap": 15,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_ex07",
+          "code": "AD-EX-7",
+          "name": "Extras Gathering Area",
+          "ap": 20,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_ex08",
+          "code": "AD-EX-8",
+          "name": "The Stage and the Endless Stairs",
+          "ap": 20,
+          "op": 1,
+          "mode": "standard"
+        },
+        {
+          "id": "act43side_ex01#f#",
+          "code": "AD-EX-1",
+          "name": "Dusty Prop Room",
+          "ap": 10,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act43side_ex02#f#",
+          "code": "AD-EX-2",
+          "name": "Actors' Makeup Room",
+          "ap": 10,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act43side_ex03#f#",
+          "code": "AD-EX-3",
+          "name": "Studio Area",
+          "ap": 15,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act43side_ex04#f#",
+          "code": "AD-EX-4",
+          "name": "Outdoor Shooting Area",
+          "ap": 15,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act43side_ex05#f#",
+          "code": "AD-EX-5",
+          "name": "Film Screening Room",
+          "ap": 15,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act43side_ex06#f#",
+          "code": "AD-EX-6",
+          "name": "Mobile Self-Service Bar",
+          "ap": 15,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act43side_ex07#f#",
+          "code": "AD-EX-7",
+          "name": "Extras Gathering Area",
+          "ap": 20,
+          "op": 1,
+          "mode": "challenge"
+        },
+        {
+          "id": "act43side_ex08#f#",
+          "code": "AD-EX-8",
+          "name": "The Stage and the Endless Stairs",
+          "ap": 20,
+          "op": 1,
+          "mode": "challenge"
+        }
+      ],
+      "info": {
+        "type": "sideStory",
+        "storyline": "ssLine_12",
+        "storylineOrder": 14,
+        "movement": null,
+        "year": 6,
+        "yearOrder": 11,
+        "enStart": 1763046000,
+        "cnStart": 1749096000
+      }
+    },
+    {
       "id": "permanent_sub_1_Darknights_Memoir",
       "kind": "intermezzi",
       "name": "Darknights Memoir",
@@ -20167,250 +20408,6 @@
       }
     },
     {
-      "id": "act43side",
-      "kind": "event",
-      "name": "Act or Die",
-      "startTime": 1763046000,
-      "endTime": 1764241199,
-      "story": true,
-      "stages": [
-        {
-          "id": "act43side_st01",
-          "code": "AD-ST-1",
-          "name": "To Incite a Death",
-          "ap": 0,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_tr01",
-          "code": "AD-TR-1",
-          "name": "Entr'acte",
-          "ap": 0,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_01",
-          "code": "AD-1",
-          "name": "Rehearsal Day",
-          "ap": 9,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_02",
-          "code": "AD-2",
-          "name": "Rehearsing a Tragedy",
-          "ap": 9,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_03",
-          "code": "AD-3",
-          "name": "Dramatique",
-          "ap": 12,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_04",
-          "code": "AD-4",
-          "name": "An Absurd Morning",
-          "ap": 12,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_st02",
-          "code": "AD-ST-2",
-          "name": "Focus",
-          "ap": 0,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_05",
-          "code": "AD-5",
-          "name": "Promises of Reunion",
-          "ap": 12,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_06",
-          "code": "AD-6",
-          "name": "Rewind the Monologue",
-          "ap": 21,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_07",
-          "code": "AD-7",
-          "name": "Blood Diamond's Song",
-          "ap": 21,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_08",
-          "code": "AD-8",
-          "name": "Take a Bow",
-          "ap": 21,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_st03",
-          "code": "AD-ST-3",
-          "name": "A Word to the Audience",
-          "ap": 0,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_ex01",
-          "code": "AD-EX-1",
-          "name": "Dusty Prop Room",
-          "ap": 10,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_ex02",
-          "code": "AD-EX-2",
-          "name": "Actors' Makeup Room",
-          "ap": 10,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_ex03",
-          "code": "AD-EX-3",
-          "name": "Studio Area",
-          "ap": 15,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_ex04",
-          "code": "AD-EX-4",
-          "name": "Outdoor Shooting Area",
-          "ap": 15,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_ex05",
-          "code": "AD-EX-5",
-          "name": "Film Screening Room",
-          "ap": 15,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_ex06",
-          "code": "AD-EX-6",
-          "name": "Mobile Self-Service Bar",
-          "ap": 15,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_ex07",
-          "code": "AD-EX-7",
-          "name": "Extras Gathering Area",
-          "ap": 20,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_ex08",
-          "code": "AD-EX-8",
-          "name": "The Stage and the Endless Stairs",
-          "ap": 20,
-          "op": 1,
-          "mode": "standard"
-        },
-        {
-          "id": "act43side_ex01#f#",
-          "code": "AD-EX-1",
-          "name": "Dusty Prop Room",
-          "ap": 10,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act43side_ex02#f#",
-          "code": "AD-EX-2",
-          "name": "Actors' Makeup Room",
-          "ap": 10,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act43side_ex03#f#",
-          "code": "AD-EX-3",
-          "name": "Studio Area",
-          "ap": 15,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act43side_ex04#f#",
-          "code": "AD-EX-4",
-          "name": "Outdoor Shooting Area",
-          "ap": 15,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act43side_ex05#f#",
-          "code": "AD-EX-5",
-          "name": "Film Screening Room",
-          "ap": 15,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act43side_ex06#f#",
-          "code": "AD-EX-6",
-          "name": "Mobile Self-Service Bar",
-          "ap": 15,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act43side_ex07#f#",
-          "code": "AD-EX-7",
-          "name": "Extras Gathering Area",
-          "ap": 20,
-          "op": 1,
-          "mode": "challenge"
-        },
-        {
-          "id": "act43side_ex08#f#",
-          "code": "AD-EX-8",
-          "name": "The Stage and the Endless Stairs",
-          "ap": 20,
-          "op": 1,
-          "mode": "challenge"
-        }
-      ],
-      "info": {
-        "type": "sideStory",
-        "storyline": "ssLine_12",
-        "storylineOrder": 14,
-        "movement": null,
-        "year": 6,
-        "yearOrder": 11,
-        "enStart": 1763046000,
-        "cnStart": 1749096000
-      }
-    },
-    {
       "id": "act1enemyduel",
       "kind": "event",
       "name": "Duel Channel: Green Grassville",
@@ -24248,6 +24245,10 @@
       "name": "Amiya's Birthday Cake",
       "sanity": 120
     },
+    "ap_supply_lt_120_2026_1": {
+      "name": "1102 Birthday Cake",
+      "sanity": 120
+    },
     "ap_supply_lt_100_2026_1": {
       "name": "Mystery Jellybeans",
       "sanity": 100
@@ -24270,6 +24271,10 @@
     },
     "ap_supply_lt_120_2026_2": {
       "name": "Oven-fresh Banolim Sweet Potato Pizza",
+      "sanity": 120
+    },
+    "ap_supply_lt_120_2026_7": {
+      "name": "Amiya's Birthday Cake",
       "sanity": 120
     }
   }

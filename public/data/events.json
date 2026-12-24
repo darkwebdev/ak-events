@@ -247,6 +247,8 @@
     "cnStart": "2026-07-20",
     "cnEnd": "2026-07-30",
     "datesPredicted": false,
+    "globalStartAt": "2026-12-26T11:00:00.000Z",
+    "globalEndAt": "2027-01-05T10:59:59.000Z",
     "type": "Side Story (Rerun)",
     "image": "data/images/CN_Act_or_Die_Rerun_banner.png",
     "link": "https://arknights.wiki.gg/wiki/Act_or_Die_Rerun",

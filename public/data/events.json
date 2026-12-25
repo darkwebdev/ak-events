@@ -129,8 +129,6 @@
     "cnStart": "2026-07-10",
     "cnEnd": "2026-07-17",
     "datesPredicted": false,
-    "globalStartAt": "2026-12-17T12:00:00.000Z",
-    "globalEndAt": "2026-12-24T10:59:59.000Z",
     "type": "Story Collection",
     "image": "data/images/EN_Bol%C3%ADvar_Diagnosed_banner.png",
     "link": "https://arknights.wiki.gg/wiki/Bol%C3%ADvar_Diagnosed",
@@ -250,7 +248,7 @@
     "globalStartAt": "2026-12-26T11:00:00.000Z",
     "globalEndAt": "2027-01-05T10:59:59.000Z",
     "type": "Side Story (Rerun)",
-    "image": "data/images/CN_Act_or_Die_Rerun_banner.png",
+    "image": "data/images/EN_Act_or_Die_Rerun_banner.png",
     "link": "https://arknights.wiki.gg/wiki/Act_or_Die_Rerun",
     "origPrime": 28,
     "hhPermits": 3,
@@ -281,19 +279,21 @@
           "sparkCost": null
         },
         {
-          "name": "Alanna",
-          "charId": "char_4178_alanna",
+          "name": "Wulfenite",
+          "charId": "char_4171_wulfen",
           "star": 5,
-          "class": "Supporter",
+          "class": "Specialist",
           "limited": false,
-          "icon": "data/images/operators/60px-Alanna_icon.png",
+          "icon": "data/images/operators/60px-Wulfenite_icon.png",
           "sparkCost": null
         }
       ],
-      "globalStart": null,
-      "globalEnd": null,
+      "globalStart": "2026-12-26",
+      "globalEnd": "2027-01-09",
       "cnStart": "2026-07-20",
-      "cnEnd": "2026-08-03"
+      "cnEnd": "2026-08-03",
+      "globalStartAt": "2026-12-26T11:00:00.000Z",
+      "globalEndAt": "2027-01-09T10:59:59.000Z"
     }
   },
   {
